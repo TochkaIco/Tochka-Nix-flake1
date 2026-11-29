@@ -325,6 +325,7 @@ in
      kdePackages.dolphin
      zip
      unzip 
+     gamescope
 
      # CLI
      vis
