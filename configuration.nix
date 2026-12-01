@@ -156,9 +156,6 @@ in
     ];
   };
 
-  # Virtualbox setup
-  virtualisation.virtualbox.host.enable = true;
-  users.extraGroups.vboxusers.members = [ "tochka" ];
 
   # Install firefox.
   programs.firefox.enable = true;
@@ -342,8 +339,7 @@ in
      arp-scan
      tigervnc
      ptouch-print
-     imagemagick
-     hexchat
+     imagemagick 
      cloudflared
      mdcat
 
@@ -376,7 +372,7 @@ in
      argocd
 
      opencode
-     antigravity
+     antigravity-ide
 
      laravel
      (php85.withExtensions ({ enabled, all }: enabled ++ [
