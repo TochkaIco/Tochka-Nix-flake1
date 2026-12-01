@@ -326,6 +326,7 @@ in
      zip
      unzip 
      gamescope
+     setserial
 
      # CLI
      vis
@@ -358,6 +359,7 @@ in
      texmaker 
      libreoffice
      headlamp
+     putty
 
      r2modman
  
