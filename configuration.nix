@@ -232,6 +232,7 @@ in
 
     # NixOs
     rebuild = "cd /home/tochka/nix; git add .; git status; sudo nixos-rebuild switch --impure --flake /home/tochka/nix/.#nixos";
+    rebuild-intensive = "cd /home/tochka/nix; git add .; git status; sudo nixos-rebuild switch --impure --flake /home/tochka/nix/.#nixos --max-jobs 20 --cores 10";
     updatere = "cd /home/tochka/nix; git add .; git status; sudo nix flake update";
     garbage-clean = "sudo nix-collect-garbage -d";
   };
