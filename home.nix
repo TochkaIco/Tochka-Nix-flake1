@@ -55,7 +55,7 @@ in
   };
 
   # SSH
-  xdg.configFile.".ssh/config" = {
+  home.file.".ssh/config" = {
     text = ''
 Host ssh-git.tochkaico.org
     User git
