@@ -345,6 +345,8 @@ in
      imagemagick 
      cloudflared
      mdcat
+     pandoc
+     python3Packages.weasyprint
 
      # Regular Apps
      telegram-desktop
