@@ -151,7 +151,7 @@ in
   users.users."tochka" = {
     isNormalUser = true;
     description = "Sasha Romanova";
-    extraGroups = [ "networkmanager" "wheel" "docker" "gamemode" ];
+    extraGroups = [ "networkmanager" "wheel" "docker" "gamemode" "dialout" ];
     packages = with pkgs; [
     #  thunderbird
     ];
@@ -326,6 +326,7 @@ in
      unzip 
      gamescope
      setserial
+     appimage-run
 
      # CLI
      vis
@@ -365,6 +366,7 @@ in
 
      # School-related
      # cisco-packet-tracer_9
+     arduino-cli
 
      # Programming
      vscode
@@ -388,7 +390,7 @@ in
      php85Packages.composer
      nodejs_26
      python3
-  ];
+   ];
 
   programs.steam = {
     enable = true;
