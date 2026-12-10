@@ -372,9 +372,9 @@ in
 
      # Programming
      vscode
-     jetbrains.phpstorm
-     jetbrains.webstorm
-     jetbrains.pycharm
+     phpstorm
+     webstorm
+     pycharm
      argocd
 
      opencode
